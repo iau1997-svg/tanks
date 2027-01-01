@@ -1,0 +1,38 @@
+{
+ "0": {
+  "triangles": 92820,
+  "drawCalls": 34,
+  "texture": 4096,
+  "webTexture": 2048,
+  "pxPerMetre": 232.13893061198863
+ },
+ "1": {
+  "triangles": 35915,
+  "drawCalls": 34,
+  "texture": 2048,
+  "webTexture": 1024,
+  "pxPerMetre": 114.04778933624591
+ },
+ "2": {
+  "triangles": 12745,
+  "drawCalls": 30,
+  "texture": 1024,
+  "webTexture": 1024,
+  "pxPerMetre": 64.27788804474228
+ },
+ "3": {
+  "triangles": 4272,
+  "drawCalls": 25,
+  "texture": 512,
+  "webTexture": 512,
+  "pxPerMetre": 35.58396074708013
+ },
+ "collision": {
+  "triangles": 286,
+  "pieces": 12
+ },
+ "files": {
+  "m1a2_abrams.glb": 23116812,
+  "m1a2_abrams_web.glb": 12871772
+ }
+}

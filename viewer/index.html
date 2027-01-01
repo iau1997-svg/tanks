@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vehicle library</title>
+<style>
+html,body{margin:0;height:100%;background:#20231f;color:#e9e7df;font:14px/1.45 system-ui,sans-serif;overflow:hidden}
+canvas{display:block}
+#p{position:fixed;left:16px;top:16px;width:264px;max-height:calc(100% - 32px);overflow:auto;background:#1b1e1aE8;border-radius:6px;padding:16px;box-sizing:border-box}
+h1{font-size:17px;margin:0 0 2px}#sub{color:#a9a898;margin:0 0 12px}
+label{display:grid;grid-template-columns:62px 1fr 62px;gap:8px;align-items:center;margin:7px 0}label output{text-align:right;color:#a9a898;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:#c8a45c}
+.b{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}button,select{font:inherit;color:inherit;background:#34382f;border:1px solid #4b5044;border-radius:4px;padding:5px 9px;cursor:pointer}button[aria-pressed=true]{background:#c8a45c;color:#1b1e1a;border-color:#c8a45c}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #e9c77f;outline-offset:2px}
+#info{color:#a9a898;border-top:1px solid #3a3e35;padding-top:10px;margin-top:10px;font-variant-numeric:tabular-nums;white-space:pre-line}
+select{width:100%}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script></head><body>
+<div id="p"><h1 id="name">Loading…</h1><p id="sub"></p><select id="veh" aria-label="Vehicle"></select>
+<div class="b" id="lod"></div>
+<label>Turret<input type="range" id="tur" min="-180" max="180" value="0"><output></output></label>
+<label>Gun<input type="range" id="gun" min="-10" max="20" value="0"><output></output></label>
+<label>Speed<input type="range" id="spd" min="-20" max="60" value="0"><output></output></label>
+<label>Hatches<input type="range" id="hat" min="0" max="100" value="0"><output></output></label>
+<label>Sun<input type="range" id="sun" min="0" max="360" value="215"><output></output></label>
+<div class="b" id="views"></div><div class="b"><button id="bcol">Collision</button><button id="bwire">Wireframe</button></div><div id="info"></div></div>
+<script type="module" src="./viewer.js"></script></body></html>
